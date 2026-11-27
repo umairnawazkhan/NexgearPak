@@ -1,0 +1,1545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexgearPak — 100% PTA Approved Smartphones & Original Accessories</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              900: '#0f172a',
+            },
+            whatsapp: {
+              500: '#25D366',
+              600: '#1ebe5d',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Smooth custom scrollbars and subtle transitions */
+    html {
+      scroll-behavior: smooth;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-blue-600 selection:text-white">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-slate-950 text-slate-200 text-xs sm:text-sm py-2 px-4 text-center border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+      <span class="inline-flex items-center gap-1.5 font-medium">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        Cash on Delivery Nationwide
+      </span>
+      <span class="hidden sm:inline text-slate-600">|</span>
+      <span>Instant WhatsApp Support</span>
+      <span class="hidden sm:inline text-slate-600">|</span>
+      <span class="text-blue-400 font-medium">1-Year Official Brand Warranty</span>
+    </div>
+  </div>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Top Row: Logo, Search, Cart -->
+      <div class="flex items-center justify-between gap-3 py-3.5">
+        <!-- Brand Logo -->
+        <a href="#" onclick="resetFilters(event)" class="flex items-center gap-3 shrink-0 group">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 flex items-center justify-center text-white shadow-md shadow-blue-600/20 group-hover:scale-105 transition-transform">
+            <!-- Sleek Mobile & Shield SVG Icon -->
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <rect x="6" y="2" width="12" height="20" rx="2.5" />
+              <path d="M10 18h4" stroke-linecap="round" />
+              <path d="M9.5 10.5l1.75 1.75 3.25-3.5" stroke-linecap="round" stroke-linejoin="round" class="text-emerald-300" />
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="text-lg sm:text-xl font-extrabold tracking-tight text-slate-900">NexgearPak</span>
+              <span class="hidden md:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800">
+                Verified Store
+              </span>
+            </div>
+            <p class="text-[11px] sm:text-xs text-slate-500 hidden sm:block">100% PTA Approved Smartphones &amp; Original Accessories</p>
+          </div>
+        </a>
+
+        <!-- Desktop Search Bar -->
+        <div class="hidden md:flex flex-1 max-w-xl mx-4">
+          <div class="relative w-full">
+            <input
+              type="text"
+              id="desktopSearchInput"
+              oninput="handleSearch(this.value)"
+              placeholder="Search Samsung, Vivo, Infinix, Redmi, chargers, earbuds..."
+              class="w-full pl-10 pr-4 py-2.5 bg-slate-100 border border-slate-200 rounded-xl text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:bg-white focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 transition-all"
+            />
+            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="8" />
+              <path d="M21 21l-4.35-4.35" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Right Actions: WhatsApp & Cart -->
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <button
+            onclick="openWhatsAppGeneral()"
+            class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-semibold text-sm border border-emerald-200 transition-colors"
+            title="Chat on WhatsApp"
+          >
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+            </svg>
+            <span>WhatsApp</span>
+          </button>
+
+          <!-- Cart Trigger Button -->
+          <button
+            onclick="toggleCart(true)"
+            class="relative inline-flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm shadow-sm transition-all active:scale-95"
+            aria-label="Open Shopping Cart"
+          >
+            <svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <path d="M16 10a4 4 0 01-8 0" />
+            </svg>
+            <span>Cart</span>
+            <span
+              id="cartBadge"
+              class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 rounded-full bg-blue-600 text-white text-xs font-bold"
+            >
+              0
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Search Bar -->
+      <div class="md:hidden pb-3">
+        <div class="relative w-full">
+          <input
+            type="text"
+            id="mobileSearchInput"
+            oninput="handleSearch(this.value)"
+            placeholder="Search mobiles, chargers, earbuds..."
+            class="w-full pl-9 pr-4 py-2 bg-slate-100 border border-slate-200 rounded-xl text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:bg-white focus:border-blue-500"
+          />
+          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8" />
+            <path d="M21 21l-4.35-4.35" stroke-linecap="round" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <nav class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 pt-1" aria-label="Product Categories">
+        <button onclick="setCategory('All')" data-cat="All" class="cat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all bg-blue-600 text-white shadow-sm">
+          All Products
+        </button>
+        <button onclick="setCategory('Smartphones')" data-cat="Smartphones" class="cat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all bg-slate-100 text-slate-700 hover:bg-slate-200">
+          Smartphones
+        </button>
+        <button onclick="setCategory('Earbuds & Audio')" data-cat="Earbuds & Audio" class="cat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all bg-slate-100 text-slate-700 hover:bg-slate-200">
+          Earbuds &amp; Audio
+        </button>
+        <button onclick="setCategory('Chargers & Cables')" data-cat="Chargers & Cables" class="cat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all bg-slate-100 text-slate-700 hover:bg-slate-200">
+          Chargers &amp; Cables
+        </button>
+        <button onclick="setCategory('Covers & Protectors')" data-cat="Covers & Protectors" class="cat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all bg-slate-100 text-slate-700 hover:bg-slate-200">
+          Covers &amp; Protectors
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white">
+    <!-- Decorative Background Glow -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 lg:py-20 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <!-- Hero Left Copy -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-sm text-xs sm:text-sm font-semibold text-blue-300">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>Pin-Packed &bull; PTA Approved &bull; Official Warranty</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+            Authentic Smartphones &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-emerald-400">Original Accessories</span> Delivered to Your Door
+          </h1>
+
+          <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Shop box-packed handsets from Samsung, Vivo, Infinix, Redmi &amp; Tecno alongside genuine fast chargers and wireless earbuds. Check your parcel before paying with insured nationwide delivery.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
+            <a
+              href="#catalog"
+              onclick="setCategory('Smartphones')"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm sm:text-base shadow-lg shadow-blue-600/30 transition-all"
+            >
+              <span>Shop Smartphones</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+
+            <button
+              onclick="openWhatsAppGeneral()"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-whatsapp-500 hover:bg-whatsapp-600 text-slate-950 font-bold text-sm sm:text-base shadow-lg shadow-emerald-500/20 transition-all"
+            >
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+              </svg>
+              <span>Chat on WhatsApp</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Hero Right Visual Showcase (Crisp Custom SVG Smartphone Display) -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-sm bg-gradient-to-b from-slate-800/80 to-slate-900/90 border border-slate-700/70 rounded-3xl p-6 shadow-2xl backdrop-blur-md">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-500/20 text-emerald-300 text-xs font-bold border border-emerald-500/30">
+                PTA Lifetime Approved
+              </span>
+              <span class="text-xs text-slate-400 font-medium">Open-Parcel Check</span>
+            </div>
+
+            <!-- Vector Dual-Phone Showcase -->
+            <div class="flex items-center justify-center py-4">
+              <svg class="w-64 h-56 drop-shadow-2xl" viewBox="0 0 280 230" fill="none">
+                <!-- Back Phone (Flagship Blue) -->
+                <g transform="translate(30, 18) rotate(-7 65 95)">
+                  <rect x="0" y="0" width="110" height="195" rx="18" fill="#1e293b" stroke="#475569" stroke-width="3" />
+                  <rect x="6" y="6" width="98" height="183" rx="14" fill="url(#phoneGrad1)" />
+                  <!-- Camera Module -->
+                  <rect x="14" y="14" width="38" height="62" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+                  <circle cx="33" cy="31" r="10" fill="#1e293b" stroke="#60a5fa" stroke-width="2" />
+                  <circle cx="33" cy="31" r="4" fill="#38bdf8" />
+                  <circle cx="33" cy="58" r="10" fill="#1e293b" stroke="#60a5fa" stroke-width="2" />
+                  <circle cx="33" cy="58" r="4" fill="#38bdf8" />
+                  <circle cx="62" cy="26" r="4" fill="#fef08a" />
+                  <text x="55" y="155" text-anchor="middle" fill="#93c5fd" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" letter-spacing="1.2">NEXGEARPAK</text>
+                </g>
+
+                <!-- Front Phone (Sleek Display) -->
+                <g transform="translate(122, 12) rotate(5 65 98)">
+                  <rect x="0" y="0" width="116" height="202" rx="20" fill="#0f172a" stroke="#64748b" stroke-width="3" />
+                  <rect x="6" y="6" width="104" height="190" rx="15" fill="url(#phoneGrad2)" />
+                  <!-- Punch hole camera -->
+                  <circle cx="58" cy="16" r="3.5" fill="#020617" />
+                  <!-- UI Screen Preview -->
+                  <rect x="16" y="34" width="84" height="44" rx="10" fill="rgba(255,255,255,0.12)" />
+                  <text x="58" y="53" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="10" font-weight="700">120Hz AMOLED</text>
+                  <text x="58" y="67" text-anchor="middle" fill="#6ee7b7" font-family="Inter, sans-serif" font-size="8" font-weight="600">5000mAh • 45W</text>
+                  <!-- Verified Shield on Screen -->
+                  <circle cx="58" cy="122" r="24" fill="rgba(16, 185, 129, 0.2)" stroke="#34d399" stroke-width="2" />
+                  <path d="M49 122l6 6 13-13" stroke="#34d399" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                  <text x="58" y="164" text-anchor="middle" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="9" font-weight="700">1-YR WARRANTY</text>
+                </g>
+
+                <defs>
+                  <linearGradient id="phoneGrad1" x1="0" y1="0" x2="110" y2="195" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#1d4ed8" />
+                    <stop offset="1" stop-color="#0f172a" />
+                  </linearGradient>
+                  <linearGradient id="phoneGrad2" x1="0" y1="0" x2="116" y2="202" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#0f172a" />
+                    <stop offset="0.5" stop-color="#1e3a8a" />
+                    <stop offset="1" stop-color="#064e3b" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+
+            <div class="mt-2 pt-3 border-t border-slate-700/70 flex items-center justify-between text-xs">
+              <div>
+                <p class="text-slate-400">Starting From</p>
+                <p class="text-base font-extrabold text-white">Rs. 27,499</p>
+              </div>
+              <a href="#catalog" class="px-3.5 py-2 rounded-xl bg-white text-slate-900 font-bold hover:bg-blue-50 transition-colors">
+                View Deals
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 Local Trust Pillars Strip -->
+  <section class="bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        <!-- Pillar 1 -->
+        <div class="flex items-start sm:items-center gap-3 p-3 rounded-2xl bg-slate-50 border border-slate-100">
+          <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-xs sm:text-sm font-bold text-slate-900">100% PTA Approved</h3>
+            <p class="text-[11px] sm:text-xs text-slate-500">IMEI verified &amp; tax paid</p>
+          </div>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="flex items-start sm:items-center gap-3 p-3 rounded-2xl bg-slate-50 border border-slate-100">
+          <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-xs sm:text-sm font-bold text-slate-900">1-Year Official Warranty</h3>
+            <p class="text-[11px] sm:text-xs text-slate-500">Authorized brand service</p>
+          </div>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="flex items-start sm:items-center gap-3 p-3 rounded-2xl bg-slate-50 border border-slate-100">
+          <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-xs sm:text-sm font-bold text-slate-900">Cash on Delivery (COD)</h3>
+            <p class="text-[11px] sm:text-xs text-slate-500">Nationwide insured shipping</p>
+          </div>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="flex items-start sm:items-center gap-3 p-3 rounded-2xl bg-slate-50 border border-slate-100">
+          <div class="w-10 h-10 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <rect x="2" y="5" width="20" height="14" rx="2" />
+              <line x1="2" y1="10" x2="22" y2="10" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-xs sm:text-sm font-bold text-slate-900">Easy Installments Available</h3>
+            <p class="text-[11px] sm:text-xs text-slate-500">3 to 12 months flexible plans</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Interactive Product Catalog -->
+  <main id="catalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+    <!-- Catalog Header & Sort Controls -->
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 sm:mb-8">
+      <div>
+        <h2 id="catalogHeading" class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+          All Genuine Products
+        </h2>
+        <p id="catalogCount" class="text-sm text-slate-500 mt-1">
+          Showing 13 verified products
+        </p>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <label for="sortSelect" class="text-xs sm:text-sm font-medium text-slate-600 whitespace-nowrap">Sort by:</label>
+        <select
+          id="sortSelect"
+          onchange="handleSort(this.value)"
+          class="px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-xs sm:text-sm font-semibold text-slate-800 focus:outline-none focus:border-blue-500 shadow-sm"
+        >
+          <option value="featured">Featured First</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 sm:gap-6">
+      <!-- Populated dynamically via JS -->
+    </div>
+
+    <!-- Empty Search State -->
+    <div id="emptyState" class="hidden text-center py-16 px-4 bg-white rounded-3xl border border-slate-200">
+      <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="8" />
+          <path d="M21 21l-4.35-4.35" stroke-linecap="round" />
+        </svg>
+      </div>
+      <h3 class="text-lg font-bold text-slate-900">No matching products found</h3>
+      <p class="text-sm text-slate-500 mt-1 max-w-md mx-auto">
+        Try searching for another brand or reset your category filter to browse all smartphones and accessories.
+      </p>
+      <button
+        onclick="resetFilters()"
+        class="mt-5 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold transition-colors"
+      >
+        Show All Products
+      </button>
+    </div>
+  </main>
+
+  <!-- Product Quick-View / Details Modal -->
+  <div
+    id="productModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-slate-950/70 backdrop-blur-sm overflow-y-auto"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div class="relative w-full max-w-3xl bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden my-auto animate-[fadeIn_0.2s_ease-out]">
+      <!-- Close Modal Button -->
+      <button
+        onclick="closeProductModal()"
+        class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center transition-colors"
+        aria-label="Close modal"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+
+      <div id="modalContent" class="grid grid-cols-1 md:grid-cols-12">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Out Shopping Cart & Local Checkout Drawer -->
+  <div
+    id="cartOverlay"
+    onclick="toggleCart(false)"
+    class="fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-xs transition-opacity"
+  ></div>
+
+  <aside
+    id="cartDrawer"
+    class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-white shadow-2xl border-l border-slate-200 transform translate-x-full transition-transform duration-300 flex flex-col"
+    aria-label="Shopping Cart"
+  >
+    <!-- Drawer Header -->
+    <div class="px-5 py-4 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 01-8 0" />
+          </svg>
+        </div>
+        <div>
+          <h2 id="drawerTitle" class="text-base font-extrabold text-slate-900">Your Shopping Cart</h2>
+          <p id="drawerSubtitle" class="text-xs text-slate-500">Free delivery on orders over Rs. 5,000</p>
+        </div>
+      </div>
+      <button
+        onclick="toggleCart(false)"
+        class="w-9 h-9 rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-slate-600 flex items-center justify-center transition-colors"
+        aria-label="Close Cart"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Drawer Body (Switches between Cart View, Checkout Form, and Confirmation) -->
+    <div id="drawerBody" class="flex-1 overflow-y-auto p-5">
+      <!-- Dynamic Content -->
+    </div>
+
+    <!-- Drawer Footer (Totals & Primary Action) -->
+    <div id="drawerFooter" class="p-5 border-t border-slate-200 bg-slate-50">
+      <!-- Dynamic Footer -->
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div
+    id="toastContainer"
+    class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 pointer-events-none transition-all duration-300 opacity-0 translate-y-4"
+  >
+    <div class="px-4 py-3 rounded-2xl bg-slate-900 text-white text-xs sm:text-sm font-semibold shadow-xl border border-slate-700 flex items-center gap-2.5">
+      <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+      <span id="toastMessage">Added to cart</span>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Chat Button (Bottom-Right) -->
+  <button
+    onclick="openWhatsAppGeneral()"
+    class="fixed bottom-5 right-5 z-40 group flex items-center gap-2.5 pl-3.5 pr-4 py-3 rounded-full bg-whatsapp-500 hover:bg-whatsapp-600 text-slate-950 font-bold text-sm shadow-xl shadow-emerald-600/30 transition-all hover:scale-105 active:scale-95"
+    aria-label="Chat with NexgearPak on WhatsApp"
+  >
+    <span class="relative flex h-3 w-3">
+      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
+      <span class="relative inline-flex rounded-full h-3 w-3 bg-white"></span>
+    </span>
+    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+    </svg>
+    <span class="hidden sm:inline">WhatsApp Help</span>
+  </button>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-300 border-t border-slate-800 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Col 1: Brand Info -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center text-white">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <rect x="6" y="2" width="12" height="20" rx="2.5" />
+                <path d="M10 18h4" stroke-linecap="round" />
+              </svg>
+            </div>
+            <span class="text-xl font-extrabold text-white">NexgearPak</span>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Your trusted local destination for 100% PTA Approved smartphones, box-packed handsets, and original mobile accessories across Pakistan.
+          </p>
+          <div class="text-xs text-slate-400 space-y-1">
+            <p><strong class="text-slate-200">Store Hours:</strong> Mon – Sat, 11:00 AM – 10:00 PM</p>
+            <p><strong class="text-slate-200">WhatsApp Support:</strong> +92 302 9312020</p>
+            <p><strong class="text-slate-200">Email:</strong> info@nexgearpak.pk</p>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Categories -->
+        <div>
+          <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-4">Categories</h4>
+          <ul class="space-y-2.5 text-sm text-slate-400">
+            <li><a href="#catalog" onclick="setCategory('Smartphones')" class="hover:text-blue-400 transition-colors">PTA Approved Smartphones</a></li>
+            <li><a href="#catalog" onclick="setCategory('Earbuds & Audio')" class="hover:text-blue-400 transition-colors">Wireless Earbuds &amp; Audio</a></li>
+            <li><a href="#catalog" onclick="setCategory('Chargers & Cables')" class="hover:text-blue-400 transition-colors">Original Fast Chargers &amp; Cables</a></li>
+            <li><a href="#catalog" onclick="setCategory('Covers & Protectors')" class="hover:text-blue-400 transition-colors">MagSafe Covers &amp; Glass Protectors</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Buyer Policies -->
+        <div>
+          <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-4">Customer Policies</h4>
+          <ul class="space-y-2.5 text-sm text-slate-400">
+            <li class="flex items-start gap-2">
+              <span class="text-emerald-400 font-bold">&bull;</span>
+              <span><strong>Open-Parcel Policy:</strong> Inspect box seal &amp; IMEI before paying COD rider.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-emerald-400 font-bold">&bull;</span>
+              <span><strong>7-Day Replacement:</strong> Instant replacement on accessory manufacturing defects.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-emerald-400 font-bold">&bull;</span>
+              <span><strong>Official Warranty:</strong> Claimable at any authorized brand service center nationwide.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Accepted Payment Badges -->
+        <div>
+          <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-4">Accepted Payments</h4>
+          <p class="text-xs text-slate-400 mb-3">
+            Pay safely via Cash on Delivery or instant digital wallets &amp; Raast bank transfer.
+          </p>
+          <div class="grid grid-cols-2 gap-2.5">
+            <div class="px-3 py-2 rounded-xl bg-slate-900 border border-slate-800 text-xs font-bold text-amber-400 text-center">
+              Cash on Delivery
+            </div>
+            <div class="px-3 py-2 rounded-xl bg-slate-900 border border-slate-800 text-xs font-bold text-rose-400 text-center">
+              JazzCash
+            </div>
+            <div class="px-3 py-2 rounded-xl bg-slate-900 border border-slate-800 text-xs font-bold text-emerald-400 text-center">
+              Easypaisa
+            </div>
+            <div class="px-3 py-2 rounded-xl bg-slate-900 border border-slate-800 text-xs font-bold text-blue-400 text-center">
+              Raast / Bank
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>&copy; 2026 NexgearPak (nexgearpak.pk). All rights reserved.</p>
+        <p>All product names &amp; logos belong to their respective brands.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Storefront Logic & Interactive State -->
+  <script>
+    // =========================================================================
+    // 1. PRODUCT CATALOG DATA (PKR Pricing, Realistic Local Pakistani Lineup)
+    // =========================================================================
+    const STORE_WHATSAPP_NUMBER = "923029312020"; // Replace with actual store WhatsApp number
+
+    const PRODUCTS = [
+      // --- SMARTPHONES ---
+      {
+        id: "vivo-y05",
+        name: "Vivo Y05",
+        brand: "Vivo",
+        category: "Smartphones",
+        price: 27499,
+        oldPrice: 29999,
+        ramStorage: "4GB / 128GB",
+        badge: "Best Budget",
+        colorAccent: "#2563eb",
+        secondaryColor: "#1e3a8a",
+        svgType: "phone",
+        ptaApproved: true,
+        warranty: "1-Year Vivo Official Warranty",
+        specs: [
+          "6.56-inch 90Hz Eye-Protection Display",
+          "4GB RAM (+4GB Extended) • 128GB Storage",
+          "5000mAh Long-Lasting Battery • Type-C",
+          "13MP AI Dual Rear Camera • Side Fingerprint"
+        ],
+        description: "Box-packed Vivo Y05 with 100% PTA approval and 1-year official Vivo Pakistan warranty. Ideal everyday smartphone with smooth 90Hz screen and all-day battery life."
+      },
+      {
+        id: "samsung-a07",
+        name: "Samsung Galaxy A07",
+        brand: "Samsung",
+        category: "Smartphones",
+        price: 34999,
+        oldPrice: 37500,
+        ramStorage: "6GB / 128GB",
+        badge: "Top Seller",
+        colorAccent: "#0284c7",
+        secondaryColor: "#0f172a",
+        svgType: "phone",
+        ptaApproved: true,
+        warranty: "1-Year Samsung Pakistan Warranty",
+        specs: [
+          "6.7-inch PLS LCD HD+ 90Hz Display",
+          "6GB RAM • 128GB Internal Storage (Expandable)",
+          "50MP Main Camera + 2MP Depth Sensor",
+          "5000mAh Battery with 25W Super Fast Charging Support"
+        ],
+        description: "Official Samsung Galaxy A07 with clean One UI experience, crisp 50MP main camera, and nationwide Samsung warranty."
+      },
+      {
+        id: "tecno-spark-30",
+        name: "Tecno Spark 30",
+        brand: "Tecno",
+        category: "Smartphones",
+        price: 38999,
+        oldPrice: 41999,
+        ramStorage: "8GB / 128GB",
+        badge: "Hot Deal",
+        colorAccent: "#059669",
+        secondaryColor: "#064e3b",
+        svgType: "phone",
+        ptaApproved: true,
+        warranty: "1-Year Carlcare Official Warranty",
+        specs: [
+          "6.78-inch FHD+ 90Hz Punch-Hole Display",
+          "8GB RAM (+8GB Memory Fusion) • 128GB ROM",
+          "64MP Sony IMX682 Main Camera",
+          "Dual Stereo Speakers with Dolby Atmos • IP64 Splash Resistant"
+        ],
+        description: "Stylish design featuring a Sony 64MP sensor, stereo speakers, and IP64 dust/splash resistance. Pin-packed with official Carlcare warranty."
+      },
+      {
+        id: "redmi-note-14",
+        name: "Xiaomi Redmi Note 14",
+        brand: "Xiaomi",
+        category: "Smartphones",
+        price: 53999,
+        oldPrice: 57999,
+        ramStorage: "8GB / 256GB",
+        badge: "120Hz AMOLED",
+        colorAccent: "#ea580c",
+        secondaryColor: "#7c2d12",
+        svgType: "phone",
+        ptaApproved: true,
+        warranty: "1-Year Smartlink / Airlink Warranty",
+        specs: [
+          "6.67-inch 120Hz FHD+ AMOLED Display (1800 nits)",
+          "Helio G99-Ultra Octa-Core Processor • 8GB / 256GB",
+          "108MP Pro-Grade Triple Camera System",
+          "5500mAh Battery with 33W Fast Charger Included in Box"
+        ],
+        description: "Vibrant 120Hz AMOLED display paired with a 108MP camera and 33W charger right inside the box. Official PTA approved unit."
+      },
+      {
+        id: "infinix-note-60",
+        name: "Infinix Note 60",
+        brand: "Infinix",
+        category: "Smartphones",
+        price: 62499,
+        oldPrice: 66000,
+        ramStorage: "8GB / 256GB",
+        badge: "45W All-Round FastCharge",
+        colorAccent: "#4f46e5",
+        secondaryColor: "#1e1b4b",
+        svgType: "phone",
+        ptaApproved: true,
+        warranty: "1-Year Carlcare Official Warranty",
+        specs: [
+          "6.78-inch Curved 120Hz AMOLED Display • In-Display Fingerprint",
+          "8GB RAM (+8GB Extended) • 256GB UFS 2.2 Storage",
+          "108MP OIS Night Master Camera • 32MP Selfie",
+          "5000mAh Battery • 45W FastCharge + Wireless MagCharge Support"
+        ],
+        description: "Flagship-grade curved AMOLED screen, OIS camera stabilization, and 45W fast charging in a sleek metallic frame."
+      },
+
+      // --- EARBUDS & AUDIO ---
+      {
+        id: "audionic-airbud-550",
+        name: "Audionic Airbud 550",
+        brand: "Audionic",
+        category: "Earbuds & Audio",
+        price: 3899,
+        oldPrice: 4800,
+        ramStorage: "Quad-Mic ENC",
+        badge: "Local Favorite",
+        colorAccent: "#0f172a",
+        secondaryColor: "#334155",
+        svgType: "earbuds",
+        ptaApproved: false,
+        warranty: "1-Year Audionic Brand Warranty",
+        specs: [
+          "Quad-Mic Environmental Noise Cancellation (ENC) for Clear Calls",
+          "Low-Latency Gaming Mode (45ms)",
+          "Up to 30 Hours Total Playtime with Charging Case",
+          "IPX5 Sweat & Splash Proof • Type-C Fast Charging"
+        ],
+        description: "Engineered for crystal-clear outdoor calls and punchy bass. Backed by Audionic Pakistan's 1-year replacement warranty."
+      },
+      {
+        id: "ronin-r520",
+        name: "Ronin R-520 Wireless Earbuds",
+        brand: "Ronin",
+        category: "Earbuds & Audio",
+        price: 4499,
+        oldPrice: 5500,
+        ramStorage: "Bluetooth 5.3",
+        badge: "Original Seal",
+        colorAccent: "#2563eb",
+        secondaryColor: "#1e293b",
+        svgType: "earbuds",
+        ptaApproved: false,
+        warranty: "1-Year Ronin Official Warranty",
+        specs: [
+          "13mm Dynamic Titanium Drivers for Deep Bass",
+          "Bluetooth 5.3 Instant Auto-Pairing",
+          "Smart Touch Controls & Voice Assistant Support",
+          "28 Hours Playtime • Ergonomic Lightweight Fit"
+        ],
+        description: "Premium matte finish wireless earbuds from Ronin with reliable Bluetooth 5.3 connectivity and 1-year official warranty."
+      },
+      {
+        id: "anker-r50i",
+        name: "Anker Soundcore R50i",
+        brand: "Anker",
+        category: "Earbuds & Audio",
+        price: 5799,
+        oldPrice: 6999,
+        ramStorage: "22 EQ Presets",
+        badge: "Global Top Rated",
+        colorAccent: "#0284c7",
+        secondaryColor: "#0c4a6e",
+        svgType: "earbuds",
+        ptaApproved: false,
+        warranty: "18-Month Official Warranty",
+        specs: [
+          "Soundcore App Support with 22 Custom EQ Sound Modes",
+          "10 Hours Single Charge / 30 Hours with Case",
+          "10-Min Quick Charge = 2 Hours Playtime",
+          "AI-Enhanced 2-Mic Clear Calls • Built-in Lanyard"
+        ],
+        description: "100% genuine Anker Soundcore R50i featuring customizable BassUp EQ via the Soundcore mobile app and ultra-fast charging."
+      },
+
+      // --- CHARGERS & CABLES ---
+      {
+        id: "samsung-25w-adapter",
+        name: "Samsung 25W Original Super Fast Adapter",
+        brand: "Samsung",
+        category: "Chargers & Cables",
+        price: 3499,
+        oldPrice: 4500,
+        ramStorage: "25W PD PPS",
+        badge: "100% Original",
+        colorAccent: "#1e293b",
+        secondaryColor: "#0f172a",
+        svgType: "charger",
+        ptaApproved: false,
+        warranty: "6-Month Replacement Warranty",
+        specs: [
+          "Genuine Samsung EP-T2510 USB-C Super Fast Charger",
+          "25W Power Delivery (PD 3.0) with PPS Smart Voltage",
+          "Over-Current, Short-Circuit & Temperature Protection",
+          "Compatible with Samsung Galaxy A, S, M & Z Series"
+        ],
+        description: "Guaranteed original Samsung 25W USB-C power adapter—protects battery health and triggers authentic Super Fast Charging."
+      },
+      {
+        id: "baseus-30w-gan",
+        name: "Baseus 30W GaN5 Mini Fast Charger",
+        brand: "Baseus",
+        category: "Chargers & Cables",
+        price: 3999,
+        oldPrice: 4999,
+        ramStorage: "30W GaN5",
+        badge: "Compact GaN",
+        colorAccent: "#d97706",
+        secondaryColor: "#78350f",
+        svgType: "charger",
+        ptaApproved: false,
+        warranty: "6-Month Brand Warranty",
+        specs: [
+          "Latest GaN5 Technology — 50% Smaller & Cooler Operation",
+          "30W Max Output for iPhone, Samsung, Pixel & iPad",
+          "BCT Smart Cooling Chip Prevents Overheating",
+          "UK 3-Pin / EU Pin Compatible Heavy-Duty Build"
+        ],
+        description: "Pocket-sized Baseus 30W Gallium Nitride (GaN) charger delivering high-speed, low-heat charging for Android and iPhone devices."
+      },
+      {
+        id: "anker-type-c-cable",
+        name: "Anker 60W Type-C Braided Cable (6ft)",
+        brand: "Anker",
+        category: "Chargers & Cables",
+        price: 1699,
+        oldPrice: 2200,
+        ramStorage: "60W / 6ft",
+        badge: "10,000+ Bend Lifespan",
+        colorAccent: "#2563eb",
+        secondaryColor: "#1d4ed8",
+        svgType: "cable",
+        ptaApproved: false,
+        warranty: "12-Month Warranty",
+        specs: [
+          "Double-Braided Nylon Exterior for Tangle-Free Durability",
+          "Supports up to 60W High-Speed PD Fast Charging",
+          "Extra-Long 6ft (1.8m) Reach for Bedside or Sofa Use",
+          "480Mbps High-Speed Data Sync"
+        ],
+        description: "Heavy-duty braided USB-C to USB-C fast charging cable built to withstand over 10,000 bends without fraying."
+      },
+
+      // --- COVERS & PROTECTORS ---
+      {
+        id: "magsafe-matte-case",
+        name: "Matte MagSafe Shockproof Case",
+        brand: "NexgearPak Armor",
+        category: "Covers & Protectors",
+        price: 1299,
+        oldPrice: 1800,
+        ramStorage: "Drop-Tested",
+        badge: "Anti-Fingerprint",
+        colorAccent: "#334155",
+        secondaryColor: "#0f172a",
+        svgType: "case",
+        ptaApproved: false,
+        warranty: "7-Day Fit Guarantee",
+        specs: [
+          "Translucent Frosted Matte Back (Zero Fingerprint Smudges)",
+          "Built-In N52 Strong Magnetic Ring for MagSafe Accessories",
+          "Raised Camera Lip & Air-Cushion Shockproof Corners",
+          "Available for Samsung, iPhone, Redmi, Vivo & Infinix Models"
+        ],
+        description: "Sleek frosted matte case with tactile metallic buttons, raised lens guard, and shock-absorbing bumper edges. Specify your phone model at checkout!"
+      },
+      {
+        id: "privacy-tempered-glass",
+        name: "9H Privacy Tempered Glass Protector",
+        brand: "ShieldPro",
+        category: "Covers & Protectors",
+        price: 899,
+        oldPrice: 1300,
+        ramStorage: "28° Anti-Spy",
+        badge: "Easy Install Kit",
+        colorAccent: "#0f172a",
+        secondaryColor: "#1e293b",
+        svgType: "glass",
+        ptaApproved: false,
+        warranty: "Breakage-Free Transit",
+        specs: [
+          "28-Degree Anti-Peep Privacy Filter for Public & Commute Use",
+          "9H Hardness Scratch & Shatter Resistant Japanese Glass",
+          "Oleophobic Coating Resists Oil & Sweat",
+          "Includes Wet/Dry Wipes & Dust Absorber Sticker"
+        ],
+        description: "Keep your screen private in buses, offices, and cafes while protecting your display from drops and keys."
+      }
+    ];
+
+    // Cross-sell accessory add-ons shown inside Smartphone Quick-View Modal
+    const MODAL_ADDONS = [
+      { id: "samsung-25w-adapter", label: "Add 25W Original Fast Charger", price: 3499 },
+      { id: "magsafe-matte-case", label: "Add Matte Shockproof Cover", price: 1299 },
+      { id: "privacy-tempered-glass", label: "Add 9H Tempered Glass Protector", price: 899 }
+    ];
+
+    // =========================================================================
+    // 2. APPLICATION STATE
+    // =========================================================================
+    let state = {
+      selectedCategory: "All",
+      searchQuery: "",
+      sortBy: "featured",
+      cart: [], // Array of { productId, qty }
+      drawerView: "cart", // 'cart' | 'checkout' | 'confirmation'
+      lastOrder: null
+    };
+
+    // Format PKR currency cleanly
+    function formatPKR(amount) {
+      return "Rs. " + Number(amount).toLocaleString("en-PK");
+    }
+
+    // =========================================================================
+    // 3. CRISP SVG PRODUCT ILLUSTRATIONS (Zero External Image Dependencies)
+    // =========================================================================
+    function renderProductSVG(product) {
+      const c1 = product.colorAccent || "#2563eb";
+      const c2 = product.secondaryColor || "#0f172a";
+
+      if (product.svgType === "phone") {
+        return `
+          <svg class="w-36 h-40 mx-auto drop-shadow-md group-hover:scale-105 transition-transform duration-300" viewBox="0 0 140 160" fill="none">
+            <rect x="30" y="8" width="80" height="144" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2.5"/>
+            <rect x="35" y="13" width="70" height="134" rx="10" fill="url(#grad-${product.id})"/>
+            <!-- Camera Island -->
+            <rect x="41" y="19" width="26" height="44" rx="8" fill="#020617" fill-opacity="0.85" stroke="#475569" stroke-width="1"/>
+            <circle cx="54" cy="31" r="6.5" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>
+            <circle cx="54" cy="31" r="2.5" fill="#38bdf8"/>
+            <circle cx="54" cy="50" r="6.5" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>
+            <circle cx="54" cy="50" r="2.5" fill="#38bdf8"/>
+            <circle cx="74" cy="27" r="2.5" fill="#fef08a"/>
+            <!-- Spec Pill on Illustration -->
+            <rect x="43" y="114" width="54" height="18" rx="6" fill="rgba(15,23,42,0.75)"/>
+            <text x="70" y="126" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="7.5" font-weight="700">${product.ramStorage}</text>
+            <defs>
+              <linearGradient id="grad-${product.id}" x1="35" y1="13" x2="105" y2="147" gradientUnits="userSpaceOnUse">
+                <stop stop-color="${c1}"/>
+                <stop offset="1" stop-color="${c2}"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        `;
+      }
+
+      if (product.svgType === "earbuds") {
+        return `
+          <svg class="w-36 h-40 mx-auto drop-shadow-md group-hover:scale-105 transition-transform duration-300" viewBox="0 0 140 160" fill="none">
+            <!-- Charging Case -->
+            <rect x="32" y="42" width="76" height="84" rx="26" fill="${c2}" stroke="#475569" stroke-width="2.5"/>
+            <path d="M32 74H108" stroke="#64748b" stroke-width="2"/>
+            <circle cx="70" cy="88" r="3.5" fill="#34d399"/>
+            <!-- Left & Right Earbuds -->
+            <rect x="45" y="24" width="16" height="36" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+            <circle cx="53" cy="32" r="5" fill="${c1}"/>
+            <rect x="79" y="24" width="16" height="36" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+            <circle cx="87" cy="32" r="5" fill="${c1}"/>
+            <text x="70" y="112" text-anchor="middle" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="8" font-weight="700">${product.brand.toUpperCase()}</text>
+          </svg>
+        `;
+      }
+
+      if (product.svgType === "charger") {
+        return `
+          <svg class="w-36 h-40 mx-auto drop-shadow-md group-hover:scale-105 transition-transform duration-300" viewBox="0 0 140 160" fill="none">
+            <!-- Prongs -->
+            <rect x="52" y="16" width="8" height="22" rx="2" fill="#94a3b8"/>
+            <rect x="80" y="16" width="8" height="22" rx="2" fill="#94a3b8"/>
+            <!-- Adapter Body -->
+            <rect x="36" y="36" width="68" height="88" rx="14" fill="${c2}" stroke="#475569" stroke-width="2.5"/>
+            <rect x="44" y="46" width="52" height="68" rx="10" fill="${c1}" fill-opacity="0.25"/>
+            <!-- Lightning Bolt -->
+            <path d="M73 58L60 80H70L67 102L80 80H70L73 58Z" fill="#fbbf24"/>
+            <text x="70" y="116" text-anchor="middle" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="8" font-weight="700">${product.ramStorage}</text>
+          </svg>
+        `;
+      }
+
+      if (product.svgType === "cable") {
+        return `
+          <svg class="w-36 h-40 mx-auto drop-shadow-md group-hover:scale-105 transition-transform duration-300" viewBox="0 0 140 160" fill="none">
+            <!-- Coiled Braided Cable -->
+            <circle cx="70" cy="84" r="36" stroke="${c1}" stroke-width="8" stroke-dasharray="6 4"/>
+            <circle cx="70" cy="84" r="26" stroke="${c2}" stroke-width="5"/>
+            <!-- Type-C Connectors -->
+            <rect x="46" y="24" width="14" height="24" rx="4" fill="#1e293b"/>
+            <rect x="49" y="16" width="8" height="8" rx="1.5" fill="#94a3b8"/>
+            <rect x="80" y="24" width="14" height="24" rx="4" fill="#1e293b"/>
+            <rect x="83" y="16" width="8" height="8" rx="1.5" fill="#94a3b8"/>
+          </svg>
+        `;
+      }
+
+      if (product.svgType === "case") {
+        return `
+          <svg class="w-36 h-40 mx-auto drop-shadow-md group-hover:scale-105 transition-transform duration-300" viewBox="0 0 140 160" fill="none">
+            <rect x="32" y="12" width="76" height="136" rx="16" fill="${c2}" stroke="#64748b" stroke-width="3"/>
+            <!-- Camera Cutout -->
+            <rect x="40" y="20" width="28" height="32" rx="8" fill="#020617" stroke="#94a3b8" stroke-width="1.5"/>
+            <!-- MagSafe Ring -->
+            <circle cx="70" cy="86" r="22" stroke="#e2e8f0" stroke-width="4" stroke-opacity="0.85"/>
+            <path d="M70 112V124" stroke="#e2e8f0" stroke-width="4" stroke-linecap="round" stroke-opacity="0.85"/>
+          </svg>
+        `;
+      }
+
+      // Tempered Glass Protector
+      return `
+        <svg class="w-36 h-40 mx-auto drop-shadow-md group-hover:scale-105 transition-transform duration-300" viewBox="0 0 140 160" fill="none">
+          <rect x="34" y="12" width="72" height="136" rx="14" fill="url(#glassGrad)" stroke="#38bdf8" stroke-width="2"/>
+          <path d="M46 28L94 76" stroke="#ffffff" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+          <path d="M46 44L78 76" stroke="#ffffff" stroke-width="2" stroke-opacity="0.3" stroke-linecap="round"/>
+          <rect x="46" y="110" width="48" height="18" rx="6" fill="#0f172a" fill-opacity="0.8"/>
+          <text x="70" y="122" text-anchor="middle" fill="#38bdf8" font-family="Inter, sans-serif" font-size="8" font-weight="700">9H PRIVACY</text>
+          <defs>
+            <linearGradient id="glassGrad" x1="34" y1="12" x2="106" y2="148" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#1e293b"/>
+              <stop offset="1" stop-color="#0f172a"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      `;
+    }
+
+    // =========================================================================
+    // 4. CATALOG RENDERING, FILTERING & SORTING
+    // =========================================================================
+    function getFilteredProducts() {
+      let list = [...PRODUCTS];
+
+      if (state.selectedCategory !== "All") {
+        list = list.filter(p => p.category === state.selectedCategory);
+      }
+
+      if (state.searchQuery.trim() !== "") {
+        const q = state.searchQuery.toLowerCase().trim();
+        list = list.filter(p =>
+          p.name.toLowerCase().includes(q) ||
+          p.brand.toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q) ||
+          p.ramStorage.toLowerCase().includes(q)
+        );
+      }
+
+      if (state.sortBy === "price-low") {
+        list.sort((a, b) => a.price - b.price);
+      } else if (state.sortBy === "price-high") {
+        list.sort((a, b) => b.price - a.price);
+      }
+
+      return list;
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById("productGrid");
+      const emptyState = document.getElementById("emptyState");
+      const heading = document.getElementById("catalogHeading");
+      const countText = document.getElementById("catalogCount");
+
+      const filtered = getFilteredProducts();
+
+      heading.textContent = state.selectedCategory === "All"
+        ? "All Genuine Products"
+        : state.selectedCategory;
+      countText.textContent = `Showing ${filtered.length} verified ${filtered.length === 1 ? "item" : "items"}`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = "";
+        emptyState.classList.remove("hidden");
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+
+      grid.innerHTML = filtered.map(product => {
+        const monthlyInstallment = Math.round(product.price / 12);
+        const isPhone = product.category === "Smartphones";
+
+        return `
+          <article class="group bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-xl hover:border-blue-300 transition-all duration-300 flex flex-col overflow-hidden">
+            <!-- Top Illustration Area (Clickable for Quick View) -->
+            <div
+              onclick="openProductModal('${product.id}')"
+              class="relative bg-gradient-to-b from-slate-100/80 to-slate-50 pt-5 pb-4 px-4 cursor-pointer border-b border-slate-100"
+            >
+              <!-- Top Badges -->
+              <div class="flex items-center justify-between gap-1 mb-2">
+                <span class="px-2.5 py-1 rounded-lg bg-slate-900 text-white text-[10px] font-bold tracking-wide">
+                  ${product.badge}
+                </span>
+                ${product.ptaApproved ? `
+                  <span class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-emerald-100 text-emerald-800 text-[10px] font-bold">
+                    <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                      <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    PTA Approved
+                  </span>
+                ` : `
+                  <span class="px-2 py-1 rounded-lg bg-blue-50 text-blue-700 text-[10px] font-bold">
+                    ${product.ramStorage}
+                  </span>
+                `}
+              </div>
+
+              <!-- SVG Illustration -->
+              <div class="py-1">
+                ${renderProductSVG(product)}
+              </div>
+
+              <!-- Quick View Hover Hint -->
+              <div class="mt-1 text-center">
+                <span class="inline-block text-[11px] font-semibold text-blue-600 group-hover:underline">
+                  Tap for Full Specs &amp; Bundles &rarr;
+                </span>
+              </div>
+            </div>
+
+            <!-- Card Body -->
+            <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 text-xs text-slate-500 font-medium mb-1">
+                  <span>${product.brand}</span>
+                  <span>${product.category}</span>
+                </div>
+
+                <h3
+                  onclick="openProductModal('${product.id}')"
+                  class="text-base sm:text-lg font-extrabold text-slate-900 group-hover:text-blue-600 transition-colors cursor-pointer line-clamp-1"
+                >
+                  ${product.name}
+                </h3>
+
+                <!-- Warranty Pill -->
+                <div class="mt-2 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-[11px] font-semibold">
+                  <svg class="w-3.5 h-3.5 text-blue-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <span class="truncate">${product.warranty}</span>
+                </div>
+              </div>
+
+              <!-- Price & Action Buttons -->
+              <div class="mt-4 pt-3.5 border-t border-slate-100">
+                <div class="flex items-baseline gap-2">
+                  <span class="text-lg sm:text-xl font-extrabold text-slate-900">${formatPKR(product.price)}</span>
+                  ${product.oldPrice ? `<span class="text-xs text-slate-400 line-through">${formatPKR(product.oldPrice)}</span>` : ""}
+                </div>
+
+                ${isPhone ? `
+                  <button
+                    onclick="openProductModal('${product.id}', true)"
+                    class="mt-1.5 w-full text-left text-[11px] font-semibold text-purple-700 hover:text-purple-900 flex items-center gap-1"
+                  >
+                    <span>Or from ${formatPKR(monthlyInstallment)}/mo (Installment Estimate)</span>
+                  </button>
+                ` : `
+                  <p class="mt-1.5 text-[11px] text-emerald-700 font-medium">In Stock &bull; Ready for COD</p>
+                `}
+
+                <div class="mt-3.5 grid grid-cols-5 gap-2">
+                  <button
+                    onclick="addToCart('${product.id}', 1)"
+                    class="col-span-4 py-2.5 px-3 rounded-xl bg-blue-600 hover:bg-blue-700 active:scale-95 text-white text-xs sm:text-sm font-bold shadow-xs transition-all flex items-center justify-center gap-1.5"
+                  >
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                      <path d="M12 5v14M5 12h14" stroke-linecap="round"/>
+                    </svg>
+                    <span>Add to Cart</span>
+                  </button>
+
+                  <button
+                    onclick="orderProductWhatsApp('${product.id}')"
+                    class="col-span-1 py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 flex items-center justify-center transition-colors"
+                    title="Order via WhatsApp"
+                    aria-label="Order ${product.name} via WhatsApp"
+                  >
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function setCategory(category) {
+      state.selectedCategory = category;
+
+      // Update active styling on category tabs
+      document.querySelectorAll(".cat-tab").forEach(btn => {
+        if (btn.dataset.cat === category) {
+          btn.className = "cat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all bg-blue-600 text-white shadow-sm";
+        } else {
+          btn.className = "cat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all bg-slate-100 text-slate-700 hover:bg-slate-200";
+        }
+      });
+
+      renderCatalog();
+    }
+
+    function handleSearch(value) {
+      state.searchQuery = value;
+      // Keep desktop and mobile inputs synced
+      const dInput = document.getElementById("desktopSearchInput");
+      const mInput = document.getElementById("mobileSearchInput");
+      if (dInput && dInput.value !== value) dInput.value = value;
+      if (mInput && mInput.value !== value) mInput.value = value;
+
+      renderCatalog();
+    }
+
+    function handleSort(value) {
+      state.sortBy = value;
+      renderCatalog();
+    }
+
+    function resetFilters(event) {
+      if (event) event.preventDefault();
+      state.selectedCategory = "All";
+      state.searchQuery = "";
+      state.sortBy = "featured";
+
+      const dInput = document.getElementById("desktopSearchInput");
+      const mInput = document.getElementById("mobileSearchInput");
+      const sortSel = document.getElementById("sortSelect");
+      if (dInput) dInput.value = "";
+      if (mInput) mInput.value = "";
+      if (sortSel) sortSel.value = "featured";
+
+      setCategory("All");
+    }
+
+    // =========================================================================
+    // 5. PRODUCT QUICK-VIEW / DETAILS MODAL & ACCESSORY BUNDLES
+    // =========================================================================
+    let activeModalProduct = null;
+    let selectedModalAddons = new Set();
+    let selectedInstallmentMonths = 6;
+
+    function openProductModal(productId, focusInstallment = false) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+
+      activeModalProduct = product;
+      selectedModalAddons = new Set();
+      selectedInstallmentMonths = 6;
+
+      renderModalContent(focusInstallment);
+
+      const modal = document.getElementById("productModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeProductModal() {
+      const modal = document.getElementById("productModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      document.body.style.overflow = "";
+      activeModalProduct = null;
+    }
+
+    function toggleModalAddon(addonId) {
+      if (selectedModalAddons.has(addonId)) {
+        selectedModalAddons.delete(addonId);
+      } else {
+        selectedModalAddons.add(addonId);
+      }
+      updateModalTotalDisplay();
+    }
+
+    function setInstallmentPlan(months) {
+      selectedInstallmentMonths = months;
+      updateModalTotalDisplay();
+    }
+
+    function getModalCombinedTotal() {
+      if (!activeModalProduct) return 0;
+      let total = activeModalProduct.price;
+      selectedModalAddons.forEach(id => {
+        const addon = MODAL_ADDONS.find(a => a.id === id);
+        if (addon) total += addon.price;
+      });
+      return total;
+    }
+
+    function updateModalTotalDisplay() {
+      const total = getModalCombinedTotal();
+      const priceEl = document.getElementById("modalCombinedPrice");
+      const instEl = document.getElementById("modalInstallmentResult");
+
+      if (priceEl) {
+        priceEl.textContent = formatPKR(total);
+      }
+
+      if (instEl && activeModalProduct) {
+        // Illustrative 15% down payment + monthly estimate
+        const downPayment = Math.round(activeModalProduct.price * 0.15);
+        const remaining = activeModalProduct.price - downPayment;
+        const monthly = Math.round((remaining * 1.08) / selectedInstallmentMonths);
+        instEl.innerHTML = `
+          <span>Advance: <strong>${formatPKR(downPayment)}</strong></span>
+          <span>&bull;</span>
+          <span><strong>${formatPKR(monthly)}/mo</strong> for ${selectedInstallmentMonths} months</span>
+        `;
+      }
+
+      // Highlight active installment pill
+      document.querySelectorAll(".inst-pill").forEach(btn => {
+        const m = Number(btn.dataset.months);
+        if (m === selectedInstallmentMonths) {
+          btn.className = "inst-pill px-3 py-1 rounded-lg text-xs font-bold bg-purple-600 text-white";
+        } else {
+          btn.className = "inst-pill px-3 py-1 rounded-lg text-xs font-semibold bg-white text-purple-800 border border-purple-200 hover:bg-purple-100";
+        }
+      });
+    }
+
+    function renderModalContent(focusInstallment) {
+      const p = activeModalProduct;
+      const isPhone = p.category === "Smartphones";
+      const modalContent = document.getElementById("modalContent");
+
+      modalContent.innerHTML = `
+        <!-- Left Illustration & Trust Column -->
+        <div class="md:col-span-5 bg-gradient-to-b from-slate-100 to-slate-50 p-6 sm:p-8 flex flex-col items-center justify-between border-b md:border-b-0 md:border-r border-slate-200">
+          <div class="w-full flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-lg bg-slate-900 text-white text-xs font-bold">${p.badge}</span>
+            ${p.ptaApproved ? `<span class="px-2.5 py-1 rounded-lg bg-emerald-100 text-emerald-800 text-xs font-bold">PTA Approved</span>` : ""}
+          </div>
+
+          <div class="my-6 scale-110">
+            ${renderProductSVG(p)}
+          </div>
+
+          <div class="w-full space-y-2 text-xs">
+            <div class="p-3 rounded-2xl bg-white border border-slate-200 flex items-center gap-2.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 shrink-0"></span>
+              <span class="font-semibold text-slate-700">${p.warranty}</span>
+            </div>
+            <div class="p-3 rounded-2xl bg-white border border-slate-200 flex items-center gap-2.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-blue-500 shrink-0"></span>
+              <span class="font-semibold text-slate-700">Open-Parcel Inspection Available</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Details, Specs & Bundles Column -->
+        <div class="md:col-span-7 p-6 sm:p-8 space-y-5 max-h-[85vh] overflow-y-auto">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-blue-600">${p.brand} &bull; ${p.category}</p>
+            <h2 class="text-2xl font-extrabold text-slate-900 mt-1">${p.name}</h2>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">${p.description}</p>
+          </div>
+
+          <!-- Key Specifications -->
+          <div>
+            <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2.5">Key Specifications</h3>
+            <ul class="space-y-2">
+              ${p.specs.map(s => `
+                <li class="flex items-start gap-2 text-xs sm:text-sm text-slate-700">
+                  <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <span>${s}</span>
+                </li>
+              `).join("")}
+            </ul>
+          </div>
+
+          ${isPhone ? `
+            <!-- Installment Plan Calculator Box -->
+            <div class="p-4 rounded-2xl bg-purple-50 border border-purple-200/80 ${focusInstallment ? 'ring-2 ring-purple-500' : ''}">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-purple-900">Easy Monthly Installments</span>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" data-months="3" onclick="setInstallmentPlan(3)" class="inst-pill px-3 py-1 rounded-lg text-xs font-semibold bg-white text-purple-800 border border-purple-200">3M</button>
+                  <button type="button" data-months="6" onclick="setInstallmentPlan(6)" class="inst-pill px-3 py-1 rounded-lg text-xs font-bold bg-purple-600 text-white">6M</button>
+                  <button type="button" data-months="12" onclick="setInstallmentPlan(12)" class="inst-pill px-3 py-1 rounded-lg text-xs font-semibold bg-white text-purple-800 border border-purple-200">12M</button>
+                </div>
+              </div>
+              <div id="modalInstallmentResult" class="text-xs sm:text-sm text-purple-900 flex flex-wrap items-center gap-2"></div>
+            </div>
+
+            <!-- Frequently Bought Together Add-ons -->
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+              <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-2.5">
+                Frequently Bought Together (Save Bundle)
+              </h3>
+              <div class="space-y-2">
+                ${MODAL_ADDONS.map(addon => `
+                  <label class="flex items-center justify-between gap-3 p-2.5 rounded-xl bg-white border border-slate-200 hover:border-blue-400 cursor-pointer transition-colors">
+                    <div class="flex items-center gap-2.5">
+                      <input
+                        type="checkbox"
+                        onchange="toggleModalAddon('${addon.id}')"
+                        class="w-4 h-4 rounded text-blue-600 focus:ring-blue-500"
+                      />
+                      <span class="text-xs sm:text-sm font-medium text-slate-800">${addon.label}</span>
+                    </div>
+                    <span class="text-xs font-bold text-blue-600">+${formatPKR(addon.price)}</span>
+                  </label>
+                `).join("")}
+              </div>
+            </div>
+          ` : ""}
+
+          <!-- Bottom Price & CTAs -->
+          <div class="pt-3 border-t border-slate-200">
+            <div class="flex items-baseline justify-between mb-4">
+              <span class="text-xs font-semibold text-slate-500">Total Price (Incl. Tax):</span>
+              <span id="modalCombinedPrice" class="text-2xl font-extrabold text-slate-900">${formatPKR(p.price)}</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <button
+                onclick="addModalBundleToCart()"
+                class="py-3 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-md shadow-blue-600/20 transition-all flex items-center justify-center gap-2"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+                  <line x1="3" y1="6" x2="21" y2="6" />
+                </svg>
+                <span>Add to Cart</span>
+              </button>
+
+              <button
+                onclick="orderModalViaWhatsApp()"
+                class="py-3 px-4 rounded-xl bg-whatsapp-500 hover:bg-whatsapp-600 text-slate-950 font-bold text-sm shadow-md shadow-emerald-500/20 transition-all flex items-center justify-center gap-2"
+              >
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                  <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                </svg>
+                <span>Order via WhatsApp</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+
+      updateModalTotalDisplay();
+    }
+
+    function addModalBundleToCart() {
+      if (!activeModalProduct) return;
+      addToCart(activeModalProduct.id, 1, false);
+      selectedModalAddons.forEach(addonId => {
+        addToCart(addonId, 1, false);
+      });
+      const count = 1 + selectedModalAddons.size;
+      showToast(`Added ${count} ${count === 1 ? "item" : "items"} to your cart`);
+      closeProductModal();
+      toggleCart(true);
+    }
+
+    function orderModalViaWhatsApp() {
+      if (!activeModalProduct) return;
+      const p = activeModalProduct;
+      const addonNames = [];
+      selectedModalAddons.forEach(id => {
+        const found = PRODUCTS.find(item => item.id === id);
+        if (found) addonNames.push(`${found.name} (${formatPKR(found.price)})`);
+      });
+
+      const total = getModalCombinedTotal();
+      let msg = `Assalam-o-Alaikum NexgearPak! I want to order:\n\n• *${p.name}* (${p.ramStorage}) - ${formatPKR(p.price)}`;
+      if (addonNames.length > 0) {
+        msg += `\n• Add-ons: ${addonNames.join(", ")}`;
+      }
+      msg += `\n\n*Estimated Total:* ${formatPKR(total)}\nPlease confirm availability & delivery details.`;
+
+      openWhatsAppURL(msg);
+    }
+// ... existing code ... -->
+      const randomNum = Math.floor(10000 + Math.random() * 90000);
+      state.lastOrder = {
+        orderId: `NGP-${randomNum}`,
+        customer: { name, phone, city, address, paymentMethod },
+        items: orderItems,
+        subtotal,
+        deliveryFee,
+        grandTotal
+      };
+// ... existing code ... -->
+    function sendConfirmedOrderOnWhatsApp() {
+      if (!state.lastOrder) return;
+      const ord = state.lastOrder;
+      const itemLines = ord.items.map(i => `• ${i.name} (x${i.qty}) - ${formatPKR(i.lineTotal)}`).join("\n");
+
+      const msg =
+        `Assalam-o-Alaikum NexgearPak! I just placed an order on your website:\n\n` +
+        `*Order ID:* ${ord.orderId}\n` +
+        `*Name:* ${ord.customer.name}\n` +
+        `*Phone:* ${ord.customer.phone}\n` +
+        `*City:* ${ord.customer.city}\n` +
+        `*Address:* ${ord.customer.address}\n` +
+        `*Payment:* ${ord.customer.paymentMethod}\n\n` +
+        `*Items:*\n${itemLines}\n\n` +
+        `*Total Payable:* ${formatPKR(ord.grandTotal)}`;
+
+      openWhatsAppURL(msg);
+    }
+
+    // =========================================================================
+    // 7. WHATSAPP HELPERS & TOAST FEEDBACK
+    // =========================================================================
+    function openWhatsAppURL(message) {
+      const encoded = encodeURIComponent(message);
+      const url = `https://wa.me/${STORE_WHATSAPP_NUMBER}?text=${encoded}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    }
+
+    function openWhatsAppGeneral() {
+      openWhatsAppURL(
+        "Assalam-o-Alaikum NexgearPak! I would like to inquire about PTA approved smartphones / original accessories."
+      );
+    }
+
+    function orderProductWhatsApp(productId) {
+      const p = PRODUCTS.find(prod => prod.id === productId);
+      if (!p) return;
+      openWhatsAppURL(
+        `Assalam-o-Alaikum NexgearPak! I want to order *${p.name}* (${p.ramStorage}) priced at *${formatPKR(p.price)}*. Please confirm availability.`
+      );
+    }
+// ... existing code ... -->
